@@ -1,0 +1,59 @@
+# --- DEPENDANCES & BUILD (Correction : sans le '/' au début) ---
+dist/
+node_modules/
+build/
+coverage/
+
+# --- LOGS ---
+logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# --- OS (Mac/Windows) ---
+.DS_Store
+Thumbs.db
+
+# --- IDEs ---
+.idea
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# --- VSCode (On garde les settings d'équipe, on ignore le reste) ---
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# --- ENVIRONNEMENT (Critique : ignore tous les .env partout) ---
+.env
+.env.development.local
+.env.test.local
+.env.production.local
+.env.local
+
+# --- TEMP & RUNTIME ---
+.temp
+.tmp
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# --- PRISMA & BASES DE DONNÉES ---
+# Ignore les fichiers générés
+/generated/prisma
+# Sécurité : ignore les bases de données locales SQLite si jamais tu en crées
+*.db
+*.db-journal
+
+# --- DIAGNOSTICS ---
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json

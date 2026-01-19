@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  cinema-db:
+    image: postgres:13.5
+    container_name: median-cinema-db
+    ports:
+      - "5435:5432"
+    environment:
+      - POSTGRES_USER=nuagepizza
+      - POSTGRES_PASSWORD=vicbas29
+      - POSTGRES_DB=cinema-db
+    volumes:
+      - cinema-postgres-data:/var/lib/postgresql/data
+    restart: always
+
+volumes:
+  cinema-postgres-data:
